@@ -1,0 +1,24 @@
+${Clients.First Name}
+${Clients.Client Id}
+${Clients.Client Owner}
+${Clients.Email}
+${Clients.Secondary Email}
+${Clients.Created By}
+${Clients.Modified By}
+${Clients.Created Time}
+${Clients.Modified Time}
+${Clients.Last Activity Time}
+${Clients.Email Opt Out}
+${Clients.Unsubscribed Mode}
+${Clients.Unsubscribed Time}
+${Clients.Client Image}
+${Clients.Home}
+${Clients.City}
+${Clients.State}
+${Clients.ZIP}
+${Clients.Progress}
+${Clients.Last Name}
+${Clients.Middle Name}
+${Clients.SSN}
+${Clients.Mobile}
+${Clients.Address}
